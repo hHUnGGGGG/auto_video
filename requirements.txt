@@ -1,0 +1,28 @@
+# ============================================================
+#  Phụ thuộc cho pipeline DỊCH & LỒNG TIẾNG VIDEO (Trung -> Việt)
+#  auto_translate_video.py / space.py / extract_subtitle.py / test.py
+#
+#  LƯU Ý: torch, torchaudio, neucodec, numpy, tqdm, soundfile được
+#  cài kèm gói `vieneu` (bản GPU). Xem README.md mục "Cài đặt".
+#  Đây là các thư viện BỔ SUNG mà pipeline trực tiếp dùng.
+# ============================================================
+
+# Client gọi LLM (tương thích OpenAI: Yescale, OpenAI, ...)
+openai>=1.0.0
+
+# Đọc khung hình / kích thước video để cắt vùng phụ đề
+opencv-python>=4.8.0
+
+# Xử lý âm thanh: low-pass filter, normalize, overlay, ghép track
+# (pydub yêu cầu ffmpeg cài sẵn trong hệ thống)
+pydub>=0.25.1
+scipy>=1.10.0
+
+# ASR + phân tách người nói (speaker diarization)
+funasr>=1.1.0
+modelscope>=1.9.0          # để tự động tải các model FunASR
+
+# Engine TTS + neural codec (backbone GPU/Standard của VieNeu-TTS)
+# Cài bản GPU: pip install "vieneu" + neucodec, hoặc `uv sync --group gpu`
+vieneu>=2.4.0
+neucodec>=0.0.4
