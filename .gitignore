@@ -1,0 +1,49 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv
+.xpu_venv
+outputs/
+.env
+
+# Finetune Data & Checkpoints
+finetune/dataset/
+finetune/output/
+
+# Merged Models
+merged_models_cache/
+
+# Local / downloaded model weights
+local_models/
+whisper_models/
+
+# VideOCR: third-party OCR tool (own repo/LICENSE), used via CLI exe locally
+VideOCR/
+
+# Media & generated artifacts (video translation/dubbing pipeline)
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wav
+*.mp3
+video/
+temp_audio/
+temp_audio_chunks/
+chunk_output_*.mp4
+
+# Generated subtitles
+*.srt
+
+# Personal documents
+*.docx
+
+# Local IDE
+.idea/
